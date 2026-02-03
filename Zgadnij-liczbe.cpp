@@ -144,6 +144,7 @@ int main()
 				range = 250;
 				secretNumber = rand() % range + 1;// Logika dla poziomu Trudnego
 			}
+			std::cout << "								Proba: 1\n";
 			std::cout << "\nZgadnij liczbe: ";
 			while (!(std::cin >> guess)) {
 				std::cout << "Blad! To nie liczba!  Podaj liczbe: ";
@@ -284,4 +285,5 @@ int main()
 	} while (option != 3);
 
 	return 0;
+
 }
